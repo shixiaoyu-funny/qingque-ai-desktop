@@ -372,10 +372,17 @@ setImmediate(async () => {
   const pic = rig.parts[0].src;
   const studio = (k, ...args) =>
     cmd({ sender: Window.all[1].webContents }, k, ...args);
-  assert.ok((await cmd({sender:Window.all[0].webContents},"authorProfile")).fail);
-  await studio("authorProfile","https://example.invalid/");
-  assert.deepEqual(externalLinks, ["https://space.bilibili.com/517323821"]);
-  console.log("PASS author link and sender restriction");
+  const petRequest = (k, key) => cmd({sender:Window.all[0].webContents},k,key);
+  assert.equal((await studio("state")).welcomePending,true);
+  assert.ok((await petRequest("welcomeDone")).fail);
+  assert.ok((await petRequest("aboutLink","project")).fail);
+  assert.ok((await studio("aboutLink","https://example.invalid/")).fail);
+  assert.ok((await studio("aboutLink","constructor")).fail);
+  for(const key of ["author","project","langcore","player","policy"]) assert.equal(await studio("aboutLink", key),true);
+  assert.deepEqual(externalLinks,["https://space.bilibili.com/517323821","https://github.com/shixiaoyu-funny/qingque-ai-desktop","https://github.com/Misakago/langcore-live2d-studio","https://github.com/banana-live2d/banana-live2d-player","https://www.bilibili.com/opus/1089707102255972370"]);
+  await studio("welcomeDone");
+  assert.equal((await studio("state")).welcomePending,false);
+  console.log("PASS welcome dismissal and trusted project links");
   const sent = await studio("send", "图片测试", pic);
   assert.equal(sent?.sent, true);
   const wire = observed.at(-1).input.at(-1).content[1].image_url;

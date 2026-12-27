@@ -29,6 +29,7 @@ import {
   ArrowRight,
   Leaf,
   Sparkles,
+  Star,
   MoreHorizontal,
   Coins,
   MessagesSquare,
@@ -1369,7 +1370,7 @@ function Page({ s, page }: any) {
             <div>Made by shixiaoyu-funny</div>
           </div>
           <button
-            onClick={() => call("authorProfile")}
+            onClick={() => call("aboutLink", "author")}
             title="在浏览器中打开 B 站主页 · UID 517323821"
           >
             作者的 B 站主页 ↗
@@ -1388,9 +1389,33 @@ function Page({ s, page }: any) {
         </p>
         <small>
           软件及第三方组件按各自许可证使用，以上素材说明不限制许可证授予的权利。
-          <br />
-          LangCore / banana-live2d-player · AGPL-3.0-only（播放器）
         </small>
+        <p>
+          ©
+          米哈游版权所有。《崩坏：星穹铁道》素材的权利归米哈游所有，其他内容的相关权利、利益均归各自所有者享有。
+        </p>
+        <div className="about-links">
+          <button onClick={() => call("aboutLink", "policy")}>
+            《崩坏：星穹铁道》同人衍生作品创作指引 V3.0 <ArrowUpRight />
+          </button>
+          <button onClick={() => call("aboutLink", "project")}>
+            <Star />在 GitHub 支持青雀
+          </button>
+        </div>
+        <h4>特别致谢</h4>
+        <p>
+          感谢 Misakago 的 LangCore Live2D
+          Studio，为青雀早期的角色制作和动态效果验证提供了帮助。桌面端使用
+          banana-live2d-player 0.18.0 渲染角色，播放器遵循 AGPL-3.0-only。
+        </p>
+        <div className="about-links">
+          <button onClick={() => call("aboutLink", "langcore")}>
+            LangCore Live2D Studio <ArrowUpRight />
+          </button>
+          <button onClick={() => call("aboutLink", "player")}>
+            banana-live2d-player <ArrowUpRight />
+          </button>
+        </div>
       </section>
     </div>
   );
@@ -1660,6 +1685,73 @@ function readLine({ id, text }: { id: number; text: string }) {
     done(false);
   }
 }
+function Welcome({ settings }: { settings: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  const [failed, fail] = useState(false);
+  useEffect(() => {
+    ref.current?.showModal();
+  }, []);
+  function finish(about = false) {
+    ref.current?.close();
+    void call("welcomeDone");
+    if (about) settings();
+  }
+  return (
+    <dialog
+      ref={ref}
+      className="first-meet"
+      aria-labelledby="greeting"
+      onCancel={(e) => {
+        e.preventDefault();
+        finish();
+      }}
+    >
+      <button
+        className="meet-close"
+        aria-label="关闭欢迎窗口"
+        onClick={() => finish()}
+      >
+        <X />
+      </button>
+      <div className="meet-portrait">
+        <img src={avatar} alt="青雀" />
+        <Sparkles aria-hidden="true" />
+      </div>
+      <small>青雀 · 再眯一刻</small>
+      <h2 id="greeting">往后，咱们就是同桌啦。</h2>
+      <p>
+        喜欢我来陪你的话，去 GitHub 点颗 Star 吧？
+        <br />
+        太卜大人问起，我就说今天有星象要观测。
+      </p>
+      <div className="meet-actions">
+        <button onClick={() => finish()}>先去逛逛</button>
+        <button
+          onClick={async () => {
+            if (await call("aboutLink", "project")) finish();
+            else fail(true);
+          }}
+        >
+          <Star />去 GitHub 点 Star
+          <ArrowUpRight />
+        </button>
+      </div>
+      {failed && (
+        <p role="alert">
+          浏览器未能打开，请在 GitHub 搜索 shixiaoyu-funny/qingque-ai-desktop。
+        </p>
+      )}
+      <footer>
+        免费非官方同人作品，点 Star 完全自愿。
+        <br />
+        同人指引、免责声明与致谢见
+        <button onClick={() => finish(true)}>
+          设置 → 关于青雀 <ChevronRight />
+        </button>
+      </footer>
+    </dialog>
+  );
+}
 function App() {
   const requested = new URLSearchParams(location.search).get("page") || "首页";
   const [page, select] = useState(
@@ -1794,6 +1886,18 @@ function App() {
             </div>
           </main>
         </div>
+      )}
+      {role === "studio" && s.welcomePending && (
+        <Welcome
+          settings={() => {
+            select("设置");
+            requestAnimationFrame(() =>
+              document
+                .querySelector(".about-pet")
+                ?.scrollIntoView({ block: "start" }),
+            );
+          }}
+        />
       )}
       {note && (
         <div className="toast" onClick={() => msg("")}>

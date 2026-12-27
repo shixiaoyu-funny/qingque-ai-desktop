@@ -171,8 +171,19 @@ function usage() {
     jobs: sum("kind!='对话'"),
   };
 }
+let welcomePending = false;
+const aboutLinks = new Map(
+  Object.entries({
+    author: "https://space.bilibili.com/517323821",
+    project: "https://github.com/shixiaoyu-funny/qingque-ai-desktop",
+    langcore: "https://github.com/Misakago/langcore-live2d-studio",
+    player: "https://github.com/banana-live2d/banana-live2d-player",
+    policy: "https://www.bilibili.com/opus/1089707102255972370",
+  }),
+);
 function state() {
   return {
+    welcomePending,
     cfg,
     costume,
     wardrobe,
@@ -284,6 +295,7 @@ function open(page = "首页") {
     );
     const w = studio;
     w.on("closed", () => {
+      welcomePending = false;
       studio = undefined;
     });
     w.webContents.once("did-finish-load", () => {
@@ -1157,14 +1169,21 @@ async function command(
       });
   }
   if (k === "backup") return backupData();
-  if (k === "authorProfile") {
-    if (sender !== studio?.webContents) throw Error("请在工作台打开作者主页");
-    try {
-      await shell.openExternal("https://space.bilibili.com/517323821");
-    } catch {
-      throw Error("未能打开浏览器，请在 B 站搜索 UID 517323821");
+  if (k === "welcomeDone" || k === "aboutLink") {
+    if (sender !== studio?.webContents) throw Error("请在工作台使用此功能");
+    if (k === "welcomeDone") {
+      welcomePending = false;
+      sync();
+      return;
     }
-    return;
+    const url = aboutLinks.get(a);
+    if (!url) throw Error("未知的项目链接");
+    try {
+      await shell.openExternal(url);
+      return true;
+    } catch {
+      throw Error("未能打开浏览器，请访问 " + url);
+    }
   }
   if (k === "folder") return shell.openPath(data);
   if (k === "removeMemos") {
@@ -1407,6 +1426,7 @@ async function init() {
     if (!task && !keeper) void maintain();
   }, 3600000);
   if (!db.get("welcome-1.1.1")) {
+    welcomePending = true;
     open();
     db.put("welcome-1.1.1", 1);
   }

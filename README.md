@@ -41,9 +41,19 @@
 
 遇到问题，欢迎在 Issues 留下程序版本、Windows 版本、复现步骤和脱敏后的截图。请勿上传整个数据目录。
 
+## 特别致谢
+
+感谢 **Misakago（语核酱公益站）** 的 [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio)。青雀早期的角色制作、分层适配和动态效果验证都得到了这套工作台的帮助。
+
+感谢 [banana-live2d-player](https://github.com/banana-live2d/banana-live2d-player) 提供 WebGL2 角色渲染与动态表现支持。欢迎去这两个项目看看，也给喜欢的项目点颗 Star！更多信息见 [第三方致谢与源码](THIRD_PARTY.md)。
+
 ## 同人声明与转载说明
 
 《青雀 · 再眯一刻》是个人创作的非官方《崩坏：星穹铁道》同人桌宠，与米哈游无隶属、合作或代言关系。AI 生成的对话仅供娱乐，不代表官方设定或立场。
+
+© 米哈游版权所有。《崩坏：星穹铁道》素材的权利归米哈游所有，其他内容的相关权利、利益均归各自所有者享有。
+
+请参阅[《崩坏：星穹铁道》同人衍生作品创作指引 V3.0](https://www.bilibili.com/opus/1089707102255972370)，其中第三部分涉及非周边类同人创作。链接供查阅，项目未获官方背书。软件内可在「设置 → 关于青雀」查看声明与致谢。
 
 © All rights reserved by miHoYo.  
 Other properties and any right, title, and interest thereof and therein (intellectual property rights included) not derived from Honkai: Star Rail belong to their respective owners.

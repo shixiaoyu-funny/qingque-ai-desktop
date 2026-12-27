@@ -8,3 +8,9 @@
 
 © All rights reserved by miHoYo.
 Other properties and any right, title, and interest thereof and therein (intellectual property rights included) not derived from Honkai: Star Rail belong to their respective owners.
+
+## 同人创作指引
+
+© 米哈游版权所有。《崩坏：星穹铁道》素材的权利归米哈游所有，其他内容的相关权利、利益均归各自所有者享有。
+
+参阅[《崩坏：星穹铁道》同人衍生作品创作指引 V3.0](https://www.bilibili.com/opus/1089707102255972370)。本项目为非官方同人作品。

@@ -4,6 +4,8 @@
 
 Windows x64 免费同人桌宠。支持桌面互动、六套服装自由混搭、AI 对话、本地记忆与角色资料检索。
 
+首次启动时，可以从欢迎窗口前往项目主页，或直接进入桌宠。点 Star 完全自愿。「设置 → 关于青雀」可查看免责声明、[同人指引](https://www.bilibili.com/opus/1089707102255972370) 和 [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio) 等项目的致谢与链接。
+
 ### 下载时选一个就好
 
 - **Qingque-Setup.exe** 适合日常使用。运行后按提示安装，从桌面或开始菜单启动。

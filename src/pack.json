@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "id": "qingque",
+  "order": 1,
+  "creator": {
+    "name": "青雀本地适配 · 基于 LangCore Studio",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "accent": "#50857A",
+  "assetBase": "./characters/qingque",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 0
+    },
+    "collarTop": 0.184,
+    "lashBend": true,
+    "smileBend": true,
+    "frontHairUnified": true,
+    "hairHang": 0.52,
+    "eyeGaze": {
+      "irisX": 12,
+      "irisUpY": 5,
+      "irisDownY": 7,
+      "pupilX": 12,
+      "pupilUpY": 5,
+      "pupilDownY": 7,
+      "highlightMainX": 12,
+      "highlightMainY": 6,
+      "highlightSubX": 12,
+      "highlightSubY": 6
+    }
+  },
+  "expressions": [
+    {
+      "id": "qq-nap",
+      "name": "Five more minutes",
+      "nameZh": "再眯一刻",
+      "accent": "#6D90B2",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamAngleY": -9,
+        "ParamAngleZ": 9,
+        "ParamBrowLY": -0.22,
+        "ParamBrowRY": -0.22,
+        "ParamMouthForm": 0.24
+      },
+      "partVisibility": {},
+      "description": "再眯一刻"
+    },
+    {
+      "id": "qq-oops",
+      "name": "Caught slacking",
+      "nameZh": "摸鱼被抓",
+      "accent": "#9D789E",
+      "params": {
+        "ParamAngleX": -9,
+        "ParamEyeBallX": 0.7,
+        "ParamEyeLOpen": 1.15,
+        "ParamEyeROpen": 1.14,
+        "ParamBrowLY": 0.6,
+        "ParamBrowRY": 0.33,
+        "ParamMouthOpenY": 0.38,
+        "ParamMouthForm": -0.6
+      },
+      "partVisibility": {
+        "forehead_shade": true
+      },
+      "description": "摸鱼被抓"
+    },
+    {
+      "id": "qq-lucky",
+      "name": "Lucky draw",
+      "nameZh": "自摸啦",
+      "accent": "#B18939",
+      "params": {
+        "ParamEyeStarry": 1,
+        "ParamEyeLOpen": 1.12,
+        "ParamEyeROpen": 1.12,
+        "ParamMouthOpenY": 0.67,
+        "ParamMouthForm": 0.96,
+        "ParamAngleZ": -7,
+        "ParamArmL": 0.55,
+        "ParamArmR": 0.55,
+        "ParamCheek": 0.6
+      },
+      "partVisibility": {
+        "eye_L_highlight_sub": true,
+        "eye_R_highlight_sub": true
+      },
+      "description": "自摸啦"
+    },
+    {
+      "id": "qq-wink",
+      "name": "Just between us",
+      "nameZh": "替我保密",
+      "accent": "#D6867C",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0.68,
+        "ParamAngleZ": 8,
+        "ParamBrowRY": 0.35,
+        "ParamMouthForm": 0.9,
+        "ParamCheek": 0.5
+      },
+      "partVisibility": {},
+      "description": "替我保密"
+    },
+    {
+      "id": "qq-yawn",
+      "name": "Yawning",
+      "nameZh": "哈欠连天",
+      "accent": "#538D95",
+      "params": {
+        "ParamEyeLOpen": 0.17,
+        "ParamEyeROpen": 0.15,
+        "ParamMouthOpenY": 0.93,
+        "ParamMouthForm": -0.15,
+        "ParamAngleY": 7,
+        "ParamBrowLY": 0.33,
+        "ParamBrowRY": 0.35
+      },
+      "partVisibility": {
+        "eye_L_tear": true,
+        "eye_R_tear": true,
+        "eye_L_moisture": true,
+        "eye_R_moisture": true
+      },
+      "description": "哈欠连天"
+    }
+  ],
+  "license": "Local project preview only. No redistribution rights granted.",
+  "i18n": {
+    "zh-CN": {
+      "name": "青雀 · 再眯一刻",
+      "tagline": "薄荷蓝睡衣 · 128 件",
+      "studioTitle": "青雀 · 再眯一刻 Studio",
+      "featureHint": "试试「再眯一刻」「摸鱼被抓」和「自摸啦」",
+      "keywords": "青雀 再眯一刻 Qingque 青雀 · 再眯一刻"
+    },
+    "zh-TW": {
+      "name": "青雀 · 再瞇一刻",
+      "tagline": "薄荷藍睡衣 · 128 件",
+      "studioTitle": "青雀 · 再瞇一刻 Studio",
+      "featureHint": "試試「再瞇一刻」「摸魚被抓」和「自摸啦」",
+      "keywords": "青雀 再眯一刻 Qingque 青雀 · 再瞇一刻"
+    },
+    "en": {
+      "name": "Qingque · Five More Minutes",
+      "tagline": "Mint pajamas · 128 parts",
+      "studioTitle": "Qingque · Five More Minutes Studio",
+      "featureHint": "Try five more minutes, caught slacking, and lucky draw.",
+      "keywords": "青雀 再眯一刻 Qingque Qingque · Five More Minutes"
+    },
+    "ja": {
+      "name": "青雀・あと少しだけ",
+      "tagline": "ミント色のパジャマ・128パーツ",
+      "studioTitle": "青雀・あと少しだけ Studio",
+      "featureHint": "居眠り、気まずい顔、ツモの表情を試してみてください。",
+      "keywords": "青雀 再眯一刻 Qingque 青雀・あと少しだけ"
+    },
+    "ko": {
+      "name": "청작 · 조금만 더",
+      "tagline": "민트빛 잠옷 · 128개 부품",
+      "studioTitle": "청작 · 조금만 더 Studio",
+      "featureHint": "졸음, 딴짓 들킴, 행운의 표정을 확인하세요.",
+      "keywords": "青雀 再眯一刻 Qingque 청작 · 조금만 더"
+    }
+  }
+}

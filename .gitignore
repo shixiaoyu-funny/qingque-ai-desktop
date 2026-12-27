@@ -1,0 +1,22 @@
+node_modules/
+/dist/
+build/
+release/
+*.log
+*.zip
+qa/
+.env*
+.cache/
+*.db*
+
+out/
+QingqueData/
+
+# Local versioned builds and private runtime state
+/out-*/
+settings.json
+llm.json
+backups/
+
+/Start-Qingque*.cmd
+/docs/衣橱参考/

@@ -192,7 +192,7 @@ global.fetch = async (url, opts) => {
 };
 require(
   process.env.QQ_PACK_TEST
-    ? "../out-1.0.0/win-unpacked/resources/app.asar/build/main.cjs"
+    ? "../out-public-1.0.1/win-unpacked/resources/app.asar/build/main.cjs"
     : "../build/main.cjs",
 );
 setImmediate(async () => {

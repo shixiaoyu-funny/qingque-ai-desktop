@@ -42,7 +42,7 @@
     {
       "id": "qq-nap",
       "name": "Five more minutes",
-      "nameZh": "再眯一刻",
+      "nameZh": "打瞌睡",
       "accent": "#6D90B2",
       "params": {
         "ParamEyeLOpen": 0,
@@ -54,7 +54,7 @@
         "ParamMouthForm": 0.24
       },
       "partVisibility": {},
-      "description": "再眯一刻"
+      "description": "打瞌睡"
     },
     {
       "id": "qq-oops",
@@ -141,39 +141,39 @@
   "license": "Local project preview only. No redistribution rights granted.",
   "i18n": {
     "zh-CN": {
-      "name": "青雀 · 再眯一刻",
+      "name": "青雀",
       "tagline": "薄荷蓝睡衣 · 128 件",
-      "studioTitle": "青雀 · 再眯一刻 Studio",
-      "featureHint": "试试「再眯一刻」「摸鱼被抓」和「自摸啦」",
-      "keywords": "青雀 再眯一刻 Qingque 青雀 · 再眯一刻"
+      "studioTitle": "青雀 Studio",
+      "featureHint": "试试「打瞌睡」「摸鱼被抓」和「自摸啦」",
+      "keywords": "青雀 Qingque"
     },
     "zh-TW": {
-      "name": "青雀 · 再瞇一刻",
+      "name": "青雀",
       "tagline": "薄荷藍睡衣 · 128 件",
-      "studioTitle": "青雀 · 再瞇一刻 Studio",
-      "featureHint": "試試「再瞇一刻」「摸魚被抓」和「自摸啦」",
-      "keywords": "青雀 再眯一刻 Qingque 青雀 · 再瞇一刻"
+      "studioTitle": "青雀 Studio",
+      "featureHint": "試試「打瞌睡」「摸魚被抓」和「自摸啦」",
+      "keywords": "青雀 Qingque"
     },
     "en": {
-      "name": "Qingque · Five More Minutes",
+      "name": "Qingque",
       "tagline": "Mint pajamas · 128 parts",
-      "studioTitle": "Qingque · Five More Minutes Studio",
-      "featureHint": "Try five more minutes, caught slacking, and lucky draw.",
-      "keywords": "青雀 再眯一刻 Qingque Qingque · Five More Minutes"
+      "studioTitle": "Qingque Studio",
+      "featureHint": "Try dozing off, caught slacking, and lucky draw.",
+      "keywords": "青雀 Qingque"
     },
     "ja": {
-      "name": "青雀・あと少しだけ",
+      "name": "青雀",
       "tagline": "ミント色のパジャマ・128パーツ",
-      "studioTitle": "青雀・あと少しだけ Studio",
+      "studioTitle": "青雀 Studio",
       "featureHint": "居眠り、気まずい顔、ツモの表情を試してみてください。",
-      "keywords": "青雀 再眯一刻 Qingque 青雀・あと少しだけ"
+      "keywords": "青雀 Qingque"
     },
     "ko": {
-      "name": "청작 · 조금만 더",
+      "name": "청작",
       "tagline": "민트빛 잠옷 · 128개 부품",
-      "studioTitle": "청작 · 조금만 더 Studio",
+      "studioTitle": "청작 Studio",
       "featureHint": "졸음, 딴짓 들킴, 행운의 표정을 확인하세요.",
-      "keywords": "青雀 再眯一刻 Qingque 청작 · 조금만 더"
+      "keywords": "青雀 Qingque"
     }
   }
 }

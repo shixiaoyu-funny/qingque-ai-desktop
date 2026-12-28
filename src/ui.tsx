@@ -1366,7 +1366,7 @@ function Page({ s, page }: any) {
         <div className="flex flex-wrap items-center gap-3">
           <img src={avatar} alt="" className="size-12 rounded-full" />
           <div className="mr-auto">
-            <strong>青雀 · 再眯一刻</strong> <small>v1.0.0</small>
+            <strong>青雀</strong> <small>v1.0.1</small>
             <div>Made by shixiaoyu-funny</div>
           </div>
           <button
@@ -1717,7 +1717,7 @@ function Welcome({ settings }: { settings: () => void }) {
         <img src={avatar} alt="青雀" />
         <Sparkles aria-hidden="true" />
       </div>
-      <small>青雀 · 再眯一刻</small>
+      <small>青雀</small>
       <h2 id="greeting">往后，咱们就是同桌啦。</h2>
       <p>
         喜欢我来陪你的话，去 GitHub 点颗 Star 吧？
@@ -1829,9 +1829,7 @@ function App() {
               <div>
                 <Feather />
               </div>
-              <strong>
-                青雀<small>再眯一刻</small>
-              </strong>
+              <strong>青雀</strong>
             </div>
             {Object.entries(nav).map(([name, I], i) => (
               <React.Fragment key={name}>

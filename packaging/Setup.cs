@@ -7,7 +7,7 @@ using System.Text;
 using System.Security.Cryptography;
 namespace Qingque {
  static class Setup {
-  const string title="青雀 · 再眯一刻";
+  const string title="青雀";
   static void Link(string folder,string exe){
     dynamic shell=Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell"));
     string file=Path.Combine(folder,title+".lnk");

@@ -146,12 +146,6 @@ nav {
   letter-spacing: 0.12em;
   font-size: 20px;
 }
-.brand small {
-  letter-spacing: 0.32em;
-  font-size: 11px;
-  display: block;
-  color: #b9cfc3;
-}
 nav > small {
   color: #90b4a6;
   margin: 22px 13px 8px;

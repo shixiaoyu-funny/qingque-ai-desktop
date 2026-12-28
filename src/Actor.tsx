@@ -187,7 +187,7 @@ export function Actor({
       } catch (e) {
         if (!closed) {
           console.warn("QQ_BOOT:actor-error");
-          fail(loaded ? "换装失败，请切回原始睡衣" : String(e));
+          fail(loaded ? "换装失败，请切回睡衣「再眯一刻」" : String(e));
         }
       } finally {
         changing = false;

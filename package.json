@@ -1,7 +1,7 @@
 {
   "name": "qingque-desktop",
-  "productName": "青雀 · 再眯一刻",
-  "version": "1.0.0",
+  "productName": "青雀",
+  "version": "1.0.1",
   "private": true,
   "author": "shixiaoyu-funny",
   "description": "青雀桌面伙伴 · 非官方同人作品",
@@ -41,7 +41,7 @@
       "THIRD_PARTY.md"
     ],
     "directories": {
-      "output": "out-1.0.0"
+      "output": "out-public-1.0.1"
     },
     "win": {
       "target": [

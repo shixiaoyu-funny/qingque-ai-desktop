@@ -43,7 +43,7 @@ export const collection = [
   },
 ] as const;
 // The original pajamas use the rig's own layers, with no external atlas or shoes.
-export const pajamas = { id: "original", label: "原始睡衣" } as const;
+export const pajamas = { id: "original", label: "再眯一刻" } as const;
 export const wardrobeSets = [pajamas, ...collection] as const;
 type Look = (typeof collection)[number];
 export const look = (id: unknown) => collection.find((item) => item.id === id);

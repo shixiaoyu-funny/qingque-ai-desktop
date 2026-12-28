@@ -1,4 +1,8 @@
-## 青雀 · 再眯一刻，第一次和大家见面
+## 青雀 v1.0.1
+
+应用、托盘、安装程序和快捷方式统一使用「青雀」。「再眯一刻」保留为睡衣套装名。
+
+升级前请先备份存档并从托盘退出。安装版在新目录没有存档时会沿用旧存档，请用新的「青雀」快捷方式启动。便携版请解压至新目录，再复制原来的 QingqueData 文件夹。
 
 「你忙你的，我就在这儿。要是太卜大人来问……咱俩可一直都在认真干活啊。」
 
@@ -14,6 +18,6 @@ Windows x64 免费同人桌宠。支持桌面互动、六套服装自由混搭�
 
 只想让她在桌面陪你，可以直接使用。想聊天请到「智能体 → 语言模型」配置自己的模型服务。第三方服务可能收费。屏幕观察、鼠标控制和文件访问请按需授权，相关内容可能发送至所选模型。请勿上传个人存档、密钥或未脱敏的截图。
 
-本作品为《崩坏：星穹铁道》非官方同人创作。请先阅读 [使用说明与同人声明](https://github.com/shixiaoyu-funny/qingque-ai-desktop#readme)。程序及构建源码见本版本 Source code，播放器源码与许可证见 [第三方说明](https://github.com/shixiaoyu-funny/qingque-ai-desktop/blob/v1.0.0/THIRD_PARTY.md)。
+本作品为《崩坏：星穹铁道》非官方同人创作。请先阅读 [使用说明与同人声明](https://github.com/shixiaoyu-funny/qingque-ai-desktop#readme)。程序及构建源码见本版本 Source code，播放器源码与许可证见 [第三方说明](https://github.com/shixiaoyu-funny/qingque-ai-desktop/blob/v1.0.1/THIRD_PARTY.md)。
 
 Made by [shixiaoyu-funny](https://space.bilibili.com/517323821) · 如果喜欢青雀，欢迎回仓库点一颗 Star ⭐

@@ -59,6 +59,16 @@ const portable =
   (app.isPackaged && fs.existsSync(path.join(appFolder, "portable.flag"))
     ? appFolder
     : "");
+// Keep existing installations on their original profile, including Electron storage.
+if (!qa && !portable) {
+  const legacy = path.join(app.getPath("appData"), "青雀 · 再眯一刻");
+  const hasProfile = (dir: string) =>
+    ["qingque.db", "settings.json", "llm.json"].some((file) =>
+      fs.existsSync(path.join(dir, "profile", file)),
+    );
+  if (!hasProfile(app.getPath("userData")) && hasProfile(legacy))
+    app.setPath("userData", legacy);
+}
 const data = qa
   ? path.resolve("qa")
   : portable
@@ -232,7 +242,7 @@ function bootLog(role: string, stage: string) {
   try {
     fs.appendFileSync(
       path.join(data, "startup.log"),
-      new Date().toISOString() + " 1.0.0 " + role + " " + stage + "\n",
+      new Date().toISOString() + " 1.0.1 " + role + " " + stage + "\n",
     );
   } catch {}
 }
@@ -1380,7 +1390,7 @@ async function init() {
       .createFromPath(path.join(base, "qingque/avatar.png"))
       .resize({ width: 24, height: 24 }),
   );
-  tray.setToolTip("青雀 · 再眯一刻");
+  tray.setToolTip("青雀");
   tray.on("double-click", () => open());
   tray.setContextMenu(menu());
   shortcuts();

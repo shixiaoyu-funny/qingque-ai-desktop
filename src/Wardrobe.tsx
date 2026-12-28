@@ -56,7 +56,7 @@ export function Wardrobe({ s, set: commit, call, notify }: any) {
     : sleep
       ? sleep.id === "original"
         ? pajamas.label
-        : "睡衣 · " + sleep.label
+        : pajamas.label + " · " + sleep.label
       : "自定义套装";
   async function importPng() {
     if (
@@ -202,7 +202,7 @@ export function Wardrobe({ s, set: commit, call, notify }: any) {
               <Dye c={c} set={set} />
               <small>
                 {sleep
-                  ? "睡衣上衣和短裤可分别换色，点击「原始睡衣」恢复晨雾蓝并脱鞋。"
+                  ? "睡衣上衣和短裤可分别换色，点击「再眯一刻」恢复晨雾蓝并脱鞋。"
                   : top
                     ? "选择套装会重置配色，保留袜装和配饰。"
                     : "自定义套装使用导入的原图，可单独搭配鞋履。"}

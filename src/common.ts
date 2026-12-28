@@ -16,7 +16,7 @@ export const faces = {
   shy: "鼓腮害羞",
   surprise: "星芒惊喜",
   smug: "得意坏笑",
-  lazy: "再眯一刻",
+  lazy: "打瞌睡",
   caught: "摸鱼被抓",
   mahjong: "自摸啦",
   secret: "替我保密",

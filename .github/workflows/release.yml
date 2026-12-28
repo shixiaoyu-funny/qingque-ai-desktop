@@ -50,4 +50,20 @@ jobs:
         run: |
           cd "$(dirname "$(find artifacts -name SHA256SUMS.txt -print -quit)")"
           sha256sum -c SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" --verify-tag --repo "$GITHUB_REPOSITORY" --title "青雀 · 再眯一刻 $GITHUB_REF_NAME" --notes-file "$GITHUB_WORKSPACE/RELEASE.md" Qingque-Setup.exe Qingque-Portable.zip SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --verify-tag --repo "$GITHUB_REPOSITORY" --title "青雀 $GITHUB_REF_NAME" --notes-file "$GITHUB_WORKSPACE/RELEASE.md" Qingque-Setup.exe Qingque-Portable.zip SHA256SUMS.txt      - name: Verify published downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          dest="$(mktemp -d)"
+          gh release download "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --dir "$dest" -p 'Qingque-Setup.exe' -p 'Qingque-Portable.zip' -p 'SHA256SUMS.txt'
+          cd "$dest"
+          sha256sum -c SHA256SUMS.txt
+      - name: Withdraw superseded v1.0.0 release while keeping the source tag
+        if: github.ref_name == 'v1.0.1' && github.repository == 'shixiaoyu-funny/qingque-ai-desktop'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/releases/499587044"
+          test "$(gh api "$endpoint" --jq .tag_name)" = v1.0.0
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = v1.0.1
+          gh api -X PATCH "$endpoint" -F draft=true --jq '{tag_name, draft}'

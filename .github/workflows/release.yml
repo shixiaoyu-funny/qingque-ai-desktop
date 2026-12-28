@@ -50,7 +50,8 @@ jobs:
         run: |
           cd "$(dirname "$(find artifacts -name SHA256SUMS.txt -print -quit)")"
           sha256sum -c SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" --verify-tag --repo "$GITHUB_REPOSITORY" --title "青雀 $GITHUB_REF_NAME" --notes-file "$GITHUB_WORKSPACE/RELEASE.md" Qingque-Setup.exe Qingque-Portable.zip SHA256SUMS.txt      - name: Verify published downloads
+          gh release create "$GITHUB_REF_NAME" --verify-tag --repo "$GITHUB_REPOSITORY" --title "青雀 $GITHUB_REF_NAME" --notes-file "$GITHUB_WORKSPACE/RELEASE.md" Qingque-Setup.exe Qingque-Portable.zip SHA256SUMS.txt
+      - name: Verify published downloads
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
